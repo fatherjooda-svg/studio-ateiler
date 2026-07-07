@@ -1,0 +1,348 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+body {
+    background: #fff; 
+}
+.top {
+    background-color: #fff;
+    width: 100%;
+    padding: 20px 0px;
+    box-shadow: 1px 1px 10px #000;
+}
+.container {
+    margin: 0px 80px;
+}
+.top .element {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.top .element .logo {
+    width: 200px;
+    height: auto;
+}
+.top .element .logo img {
+    width: inherit;
+    height: inherit;
+}
+.top .element .nav ul {
+    list-style: none;
+    display: flex;
+}
+.top .element .nav ul li {
+    margin-right: 30px;
+}
+.top .element .nav ul li a {
+    color: #4b5563;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-size: 14px;
+} 
+.top .element .nav ul li a:hover {
+    color: #111827;
+}
+ .but a {
+    text-decoration: none;
+    text-transform: capitalize;
+    color: #fff;
+    background-color: #a87a2a;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: .3s ease-in;
+}
+
+ .but a:hover {
+    background-color: #8c6124;
+}
+.top .element .but i {
+    margin-right: 15px;
+    padding: 10px;
+    border-radius: 50%;
+    transition: .3s ease-in;
+}
+.top .element .but i:hover {
+    background-color: #888888a6;
+    
+}
+.bg {
+    width: 100%;
+    height: 100vh;
+    background: url(../images/bg.jpg) ;
+    background-size: cover;
+    position: relative;
+}
+.overlay {
+    width: 100%;
+    height: 100vh;
+    background-color: #000;
+    opacity: 0.5;
+}
+.bg .text {
+    position: absolute;
+    top: 100px;
+    color: #fff;
+    width: 60%;
+    text-transform: capitalize;
+}
+.bg .text h1 {
+    color: #fff;
+    text-transform: capitalize;
+    /* font-size: 80px; */
+    line-height: 1.2;
+    font-size: clamp(1.5rem, 5vw, 3rem);
+}
+.bg .text p {
+    width: 60%;
+    margin: 20px 0px;
+    font-size: 20px;
+    color: #ffffffa4;
+}
+
+.bg .text .butt button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 20px;
+    /* font-size: 14px; */
+    outline: none;
+    border: 0;
+    background-color: #ffffff96;
+    color: #fff;
+    margin-right: 5px;
+    text-transform: capitalize;
+    font-size: 14px;
+    font-weight: bold;
+
+}
+.bg .text .butt button:hover {
+    background-color: #ffffffa4;
+}
+.bg .text .butt button span {
+    color: #888;
+}
+.bg .butt {
+    display: flex;
+    margin-bottom: 30px;
+}
+.bg .text .butt #active {
+    background-color: #fff;
+    color: #000;
+}
+.bg .text .but #light {
+    background-color: #ffffffa4;
+    margin-left: 10px;
+}
+.bg .text .but #light:hover {
+    background-color: #ffffff54;
+}
+/* satistics section */
+.statistics {
+    width: 100%;
+    padding: 20px 0px;
+    border-bottom: 1px solid  #4b556346;
+}
+/* .statistics .element {
+    display: flex;
+    justify-content: space-around;
+} */
+.statistics .element .row {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(20rem, 4fr));
+}
+.statistics .element .row .card {
+    text-align: center;
+    padding: 10px 60px;
+    /* width: 100%; */
+}
+.statistics .element .row h1 {
+    font-size: 45px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.statistics .element .row p {
+    text-transform: uppercase;
+    color: #6b7280;
+}
+.services {
+    width: 100%;
+    padding: 100px 0px;
+}
+.services .header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.services .header span {
+    color: #8c6124;
+    background: #f9edda;
+    text-transform: capitalize;
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+.services .header h1 {
+    text-transform: capitalize;
+    font-size: 40px;
+    margin: 10px 0px;
+}
+.services  .header p {
+    font-size: 20px;
+    color: #4b5563;
+}
+.services .element .card {
+    border: 1px solid #6b728043;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    width: 80%;
+    transition: .2s ease-in;
+    border: 1px solid #a8782077;
+}
+.services .card #icon {
+    padding: 15px;
+    color: #a87820;
+    background-color: #f9edda;
+    border-radius: 10px;
+    font-size: 20px;
+    transition: .2s ease-in;
+}
+.services .card h3 {
+    text-transform: capitalize;
+    margin: 15px 0px;
+
+}
+.services .card p {
+    margin-bottom: 15px;
+    color: #4b5563;
+}
+.services .card a {
+    text-decoration: none;
+    color: #a8782a;
+    font-size: 14px;
+}
+.services .card:hover {
+    box-shadow: 1px 1px 2px #4b5563;
+}
+.services .element {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 3fr));
+}
+.services .card:hover i {
+    margin-left: 10px;
+}
+.services .card:hover #icon {
+    background-color: #a8782a;
+    color: #fff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* tabletview */
+@media screen and (max-width:1000px){
+    .container{
+        margin: 0px 40px;
+    }
+    .top .element .nav ul{
+        display: none;
+    }
+    .top .element .but{
+        display: flex;
+    }
+    .top .element .but #toggle{
+        display: block;
+    }
+    .work .element .card {
+        width: 100%;
+    }
+    .work .element .rev{
+        display: flex;
+        flex-direction: row;
+    }
+    .work .element .card .num{
+        width: 20%;
+        border: 0px;
+        margin-right: 20px;
+    }
+    .work .element .card .num .b {
+        border: 0px;
+        margin-left: 0px;
+    }
+    .work .element .card .title {
+        text-align: left;
+    }
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* mobileview */
+@media only screen and (max-width 600px) {
+    .container{
+        margin: 0px 5%;
+    }
+    .top .but a{
+        display: none;
+    }
+    .bg .text{
+        width: 80%;
+    }
+    
+}
